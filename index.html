@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark only">
+<meta name="supported-color-schemes" content="dark">
+<title>Casino Palmer - Accueil du dossier</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="marble" aria-hidden="true">
+  <svg class="coarse" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <filter id="veinA" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0011 0.0042" numOctaves="3" seed="23" result="t"/>
+      <feColorMatrix in="t" type="matrix"
+        values="0 0 0 0 0.80  0 0 0 0 0.67  0 0 0 0 0.40  1 0 0 0 0" result="c"/>
+      <feComponentTransfer in="c" result="v">
+        <feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0.08 1 0.08 0 0 0 0 0 0 0 0 0 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="v" stdDeviation="0.2"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#veinA)"/>
+  </svg>
+  <svg class="fine" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="position:absolute;inset:0">
+    <filter id="veinB" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0026 0.0105" numOctaves="3" seed="7" result="t"/>
+      <feColorMatrix in="t" type="matrix"
+        values="0 0 0 0 0.95  0 0 0 0 0.85  0 0 0 0 0.60  1 0 0 0 0" result="c"/>
+      <feComponentTransfer in="c" result="v">
+        <feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0.04 1 0.04 0 0 0 0 0 0 0 0 0 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="v" stdDeviation="0.12"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#veinB)"/>
+  </svg>
+</div>
+
+<div class="shell">
+
+<nav>
+  <div class="nav-logo"><a href="index.html">Casino <span>Palmer</span></a></div>
+  <div class="nav-links">
+    <a class="nav-btn active" href="index.html">Accueil</a>
+    <a class="nav-btn" href="rp.html">Dossier</a>
+    <a class="nav-btn" href="hrp.html">Hors RP</a>
+    <a class="nav-btn" href="https://odoka-sites.github.io/casino-n-recrutement/" target="_blank" rel="noopener">Recrutement</a>
+  </div>
+</nav>
+
+<div class="banner-slot">
+  <img src="images/vue-ensemble.jpg" alt="Salle de jeu du Casino Palmer">
+</div>
+
+<div class="hero-text">
+  <img class="crest-logo" src="images/logo.png" alt="Casino Palmer">
+  <div class="hero-badge">Demande d'ouverture d'établissement</div>
+  <h1>Le jeu, tenu<br>comme <em>une maison</em>.</h1>
+  <p class="lead">
+    Dossier de demande d'autorisation d'exploitation d'un établissement de jeux,
+    présenté par Megan et Roy Palmer et adressé au Gouvernement de Los Santos.
+  </p>
+  <div class="flourish"><i></i><b></b><i></i></div>
+  <div class="hero-btns">
+    <a class="btn-primary" href="rp.html">Lire le dossier</a>
+    <a class="btn-secondary" href="hrp.html">Volet hors RP</a>
+  </div>
+</div>
+
+<div class="deco-band">
+  <div class="deco-band-inner">
+    <span><em>&#9670;</em> Casino Palmer</span>
+    <span><em>&#9670;</em> Établissement de jeux</span>
+    <span><em>&#9670;</em> Hôtel Von Crastenburg</span>
+    <span><em>&#9670;</em> Rockford Hills</span>
+    <span><em>&#9670;</em> Los Santos</span>
+  </div>
+  <div class="deco-band-inner">
+    <span><em>&#9670;</em> Casino Palmer</span>
+    <span><em>&#9670;</em> Établissement de jeux</span>
+    <span><em>&#9670;</em> Hôtel Von Crastenburg</span>
+    <span><em>&#9670;</em> Rockford Hills</span>
+    <span><em>&#9670;</em> Los Santos</span>
+  </div>
+</div>
+
+<div class="section section-narrow anim">
+  <div class="section-eyebrow">Pièce liminaire</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Identification du dossier</h2>
+  <div class="infos-grid">
+    <div class="info-card"><div class="info-label">Enseigne</div><div class="info-val">Casino Palmer</div></div>
+    <div class="info-card"><div class="info-label">Objet</div><div class="info-val">Exploitation d'un établissement de jeux d'argent et de divertissement</div></div>
+    <div class="info-card"><div class="info-label">Implantation</div><div class="info-val">Hôtel Von Crastenburg, secteur Rockford Hills</div></div>
+    <div class="info-card"><div class="info-label">Demandeurs</div><div class="info-val">Megan Palmer, gérante. Roy Palmer, cogérant. Associés à parts égales.</div></div>
+    <div class="info-card"><div class="info-label">Destinataire</div><div class="info-val">Gouvernement de Los Santos, et par voie de conséquence l'autorité de régulation compétente</div></div>
+    <div class="info-card"><div class="info-label">Date de dépôt</div><div class="info-val">18/09</div></div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim">
+  <div class="section-eyebrow">Composition</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Le dossier en deux volets</h2>
+  <p>Le dossier est séparé en deux documents distincts. Le premier est le dossier en lui-même, adressé au gouvernement. Le second s'adresse au staff, hors roleplay.</p>
+
+  <div class="portals">
+    <a class="portal" href="rp.html">
+      <div class="p-eye">Partie I</div>
+      <div class="p-title">Dossier Entreprise</div>
+      <ul>
+        <li>Présentation des demandeurs</li>
+        <li>Projet, lieu et offre de jeu</li>
+        <li>Organisation et règlement</li>
+        <li>Recrutement et postes</li>
+        <li>Activités, VIP et partenariats</li>
+        <li>Objectifs de l'entreprise</li>
+      </ul>
+      <div class="p-more">Ouvrir le volet roleplay &#8594;</div>
+    </a>
+    <a class="portal" href="hrp.html">
+      <div class="p-eye">Partie II</div>
+      <div class="p-title">Volet HRP</div>
+      <ul>
+        <li>Identité des joueurs</li>
+        <li>Expérience et méthode</li>
+        <li>Aspects techniques</li>
+        <li>Disponibilités</li>
+        <li>Motivation</li>
+        <li>Situations difficiles</li>
+        <li>Liens et annexes</li>
+        <li>Engagements</li>
+      </ul>
+      <div class="p-more">Ouvrir le volet hors RP &#8594;</div>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="flourish" style="margin-bottom:14px"><i></i><b></b><i></i></div>
+  <strong>Casino Palmer</strong><br>
+  Dossier de demande d'ouverture. Los Santos.
+</footer>
+
+</div>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.anim').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark only">
+<meta name="supported-color-schemes" content="dark">
+<title>Casino Palmer - Volet HRP</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="marble" aria-hidden="true">
+  <svg class="coarse" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+    <filter id="veinA" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0011 0.0042" numOctaves="3" seed="23" result="t"/>
+      <feColorMatrix in="t" type="matrix"
+        values="0 0 0 0 0.80  0 0 0 0 0.67  0 0 0 0 0.40  1 0 0 0 0" result="c"/>
+      <feComponentTransfer in="c" result="v">
+        <feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0.08 1 0.08 0 0 0 0 0 0 0 0 0 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="v" stdDeviation="0.2"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#veinA)"/>
+  </svg>
+  <svg class="fine" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="position:absolute;inset:0">
+    <filter id="veinB" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0026 0.0105" numOctaves="3" seed="7" result="t"/>
+      <feColorMatrix in="t" type="matrix"
+        values="0 0 0 0 0.95  0 0 0 0 0.85  0 0 0 0 0.60  1 0 0 0 0" result="c"/>
+      <feComponentTransfer in="c" result="v">
+        <feFuncA type="table" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0.04 1 0.04 0 0 0 0 0 0 0 0 0 0"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="v" stdDeviation="0.12"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#veinB)"/>
+  </svg>
+</div>
+
+<div class="shell">
+
+<nav>
+  <div class="nav-logo"><a href="index.html">Casino <span>Palmer</span></a></div>
+  <div class="nav-links">
+    <a class="nav-btn" href="index.html">Accueil</a>
+    <a class="nav-btn" href="rp.html">Dossier</a>
+    <a class="nav-btn active" href="hrp.html">Hors RP</a>
+    <a class="nav-btn" href="https://odoka-sites.github.io/casino-n-recrutement/" target="_blank" rel="noopener">Recrutement</a>
+  </div>
+</nav>
+
+<div class="page-header" style="margin-top:0">
+  <div class="page-header-inner">
+    <div class="page-header-eye">Partie II</div>
+    <h2>Volet <em>hors roleplay</em></h2>
+    <div class="flourish"><i></i><b></b><i></i></div>
+    <p>Éléments destinés au staff, hors fiction. Aucun élément de cette page n'est écrit en situation.</p>
+  </div>
+</div>
+
+<div class="deco-band">
+  <div class="deco-band-inner">
+    <span><em>&#9670;</em> Joueurs</span>
+    <span><em>&#9670;</em> Expérience</span>
+    <span><em>&#9670;</em> Technique</span>
+    <span><em>&#9670;</em> Disponibilités</span>
+    <span><em>&#9670;</em> Motivation</span>
+    <span><em>&#9670;</em> Annexes</span>
+  </div>
+  <div class="deco-band-inner">
+    <span><em>&#9670;</em> Joueurs</span>
+    <span><em>&#9670;</em> Expérience</span>
+    <span><em>&#9670;</em> Technique</span>
+    <span><em>&#9670;</em> Disponibilités</span>
+    <span><em>&#9670;</em> Motivation</span>
+    <span><em>&#9670;</em> Annexes</span>
+  </div>
+</div>
+
+<div class="section section-narrow anim" id="joueurs">
+  <div class="section-eyebrow">Identité</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Les joueurs</h2>
+  <div class="tscroll">
+    <table>
+    <thead><tr><th>Pseudo</th><th>Personnage</th><th>Rôle</th><th>Présence</th></tr></thead>
+    <tbody>
+      <tr><td><b>Odoka</b></td><td>Roy Palmer</td><td>Cogérant, porteur du dossier</td><td>Depuis l'ouverture du serveur</td></tr>
+      <tr><td><b>__z0z0__</b></td><td>Megan Palmer</td><td>Gérante</td><td>Depuis l'ouverture du serveur</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Nous validons le dossier à deux. La rédaction et le suivi administratif (Compta / Sites / Dossiers) sont assurés par Odoka.</p>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="experience">
+  <div class="section-eyebrow">Parcours</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Expérience et méthode</h2>
+  <p>Nous sommes un duo qui fonctionne bien depuis longtemps. Nous avons déjà géré différents groupes illégaux, qu'il s'agisse de gangs, d'organisations ou de semi-GM, mais également plusieurs entreprises, bars et LS Customs.</p>
+  <p>En dehors de GTA RP, nous avons également développé et administré des serveurs RP sur Garry's Mod réunissant une centaine de joueurs quotidiennement, ainsi que les communautés Discord qui les accompagnent. Cela représente une expérience concrète en gestion d'équipe, modération, développement, organisation et production de contenu au quotidien.</p>
+  <p>Cette expérience nous a permis de développer une méthode de travail basée sur l'organisation, la préparation et le suivi dans la durée. Nous ne souhaitons pas nous lancer sans préparation : l'ensemble de l'administratif doit être prêt avant l'ouverture : la comptabilité, le règlement, les procédures et les formations. Une partie est déjà en place et consultable, comme détaillé plus bas. Nous préférons arriver avec une structure solide et toutes les cartes en main plutôt que d'ouvrir dans la précipitation et devoir improviser par la suite.</p>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="technique">
+  <div class="section-eyebrow">Mise en œuvre</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Aspects techniques</h2>
+
+  <h4>Les jeux principaux passent par le script</h4>
+  <p>Le black jack, la roulette et les machines à sous reposeraient sur le script de casino installé sur le serveur. Les croupiers de ces tables, ainsi que le personnage qui délivre les jetons au comptoir de change, font partie de ce script. Ce sont des PNJ, pas des postes de joueurs.</p>
+  <p>C'est la raison pour laquelle aucun poste de croupier ne figure ni dans l'organigramme ni dans le plan de recrutement du volet roleplay. Les emplois que nous ouvrons à des joueurs sont ceux qui font vivre la salle autour des tables : sécurité, accueil, communication et encadrement.</p>
+
+  <h4>L'avertissement des gros gains</h4>
+  <p>Dans le volet roleplay, c'est le croupier qui prévient le client lorsqu'un gain dépasse le seuil. Concrètement, nous préférerions que cela prenne la forme d'une notification envoyée au joueur. Cela évite d'exiger de lui qu'il connaisse le règlement du casino pour ne pas se retrouver en tort, et la règle reste la même pour tout le monde. Le relais roleplay existe en complément, avec des annonces faites de temps en temps en salle par l'accueil.</p>
+
+  <h4>Le justificatif reste à discuter</h4>
+  <p>Nous sommes conscients qu'un document attestant l'origine d'une somme est aussi, en soi, un moyen de blanchir : il suffirait de faire passer de l'argent par le casino pour en ressortir avec un papier. Le seuil, la forme du document, sa durée de validité et les contrôles associés sont donc à définir avec vous, et nous nous rangerons à ce qui sera décidé.</p>
+
+  <h4>Le poker est l'exception</h4>
+  <p>La table de poker serait la seule tenue par un joueur, lors de soirées privatives. C'est un format entièrement manuel, qui demande une personne formée et disponible, et c'est pour cela qu'il n'est pas proposé à chaque ouverture. Cependant, si un script existe, nous pouvons revoir ce point et placer le poker parmi les jeux permanents.</p>
+
+  <h4>Les jetons</h4>
+  <p>Le système décrit dans le dossier suppose l'existence d'un stock de jetons réellement stockable en jeu, dans un coffre de l'établissement. Sans cet objet, la réserve, les comptages et les convois de fonds n'ont pas de support concret.</p>
+
+  <h4>Les paris sportifs</h4>
+  <p>Ce format n'est pas prévu à l'ouverture et nous n'avons pas de contenu concret. Chaque événement de ce type serait proposé au gouvernement et validé avant organisation, et resterait dans un cadre légal.</p>
+
+  <h4>Ce qui est déjà en place</h4>
+  <p>Le site public est en ligne et son formulaire de réclamation est fonctionnel : chaque dépôt arrive automatiquement dans un salon réservé à la direction, sur le Discord de l'établissement. Le Discord est monté, avec ses trois espaces : public, personnel et direction.</p>
+
+  <h4>La comptabilité et les listes</h4>
+  <p>Le dossier décrit une gestion centralisée : tablette d'entreprise, registre, comptabilité, caisses et coffres reliés entre eux, avec une machine de comptage au comptoir. Si le serveur ne permet pas ce niveau d'automatisation, tout reste jouable en manuel, avec un comptage à l'ouverture et à la fermeture.</p>
+  <p><b>Personne ne facture chez nous.</b> Un agent de sécurité, un hôte d'accueil ou un chef d'équipe est en service pendant une ouverture, et c'est cette présence qui est payée : un taux horaire sur le temps de service, complété d'une prime variable selon la recette. Versement chaque dimanche. Les heures viennent de la prise de service, l'employé n'a rien à déclarer et n'a pas accès aux comptes.</p>
+  <p><b>Tout cela existe déjà et tourne</b>, avant même l'autorisation : la comptabilité, les deux listes que la sécurité consulte à l'entrée, et nos deux documents de recrutement et de formation, écrits avant d'avoir le moindre employé. Les liens sont en annexe, en lecture. Les montants qui y figurent sont des chiffres de présentation : salaires, primes et seuils restent à définir avec le gouvernement.</p>
+
+  <h4>Besoins</h4>
+  <ul class="clean">
+    <li>Le mapping de l'Hôtel Von Crastenburg, payant, que nous sommes en mesure de financer.</li>
+    <li>Un script de casino pour les jeux principaux.</li>
+    <li>Un coffre d'établissement et des jetons réellement stockables en jeu.</li>
+    <li>La tablette d'entreprise pour la gestion administrative avec automatisation, si le système en place le permet.</li>
+    <li>Idéalement, que les jetons et les billets dans le coffre puissent être comptés automatiquement.</li>
+    <li>Idéalement, que la tablette d'entreprise remonte les heures de service et les chiffres des soirées. À défaut, nous les relèverons à la main.</li>
+    <li>La possibilité de modifier les mises minimales des tables sans intervention technique, idéalement depuis la tablette. C'est ce qui rend possibles les soirées à accès réservé. Si ce n'est pas réalisable, nous retirerons cette modulation plutôt que de l'annoncer sans pouvoir la tenir.</li>
+  </ul>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="dispos">
+  <div class="section-eyebrow">Présence</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Disponibilités</h2>
+  <div class="tscroll">
+    <table>
+    <thead><tr><th>Joueur</th><th>Créneaux</th><th>Remarques</th></tr></thead>
+    <tbody>
+      <tr><td><b>Odoka</b></td><td>Tous les jours, 21h00 à 00h00 ou 01h00</td><td>Créneau stable</td></tr>
+      <tr><td><b>__z0z0__</b></td><td>Tous les jours, 21h/22h parfois jusqu'à 02h00</td><td>Départ plus tôt certains soirs, selon des horaires de travail qui alternent entre le matin et le soir</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="motivation">
+  <div class="section-eyebrow">Intention</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Motivation</h2>
+  <p>Nous savons que tout ne se fait pas du jour au lendemain, et nous sommes prêts à prendre notre temps et à nous investir dans ce projet. Ce serveur nous plaît et nous avons envie de nous y investir à fond. Nos personnages ont aujourd'hui une situation stable, ce qui était leur objectif avant de chercher à évoluer. Nous voulons donc passer à la suite et prendre notre place en ville, et ce projet en est le moyen.</p>
+  <p>Du côté joueur, l'intérêt est de passer d'un rôle d'employé à un rôle qui génère du jeu pour les autres. C'est ce qui nous motive : un établissement de ce type ne tient debout que s'il existe une économie et une autorité qui l'encadrent, et c'est ce que ce serveur propose.</p>
+
+  <h4>Ce que le projet apporte au serveur</h4>
+  <div class="features-grid g2">
+    <div class="feature-card">
+      <div class="feature-name">Des métiers</div>
+      <div class="feature-desc">Des postes tenus par des joueurs, avec de vraies soirées de travail et pas seulement un uniforme.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-name">De l'événementiel</div>
+      <div class="feature-desc">Des ouvertures et des soirées qui donnent un lieu et une raison de se croiser.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-name">Du jeu illégal</div>
+      <div class="feature-desc">Les convois de fonds constituent une cible, et un casino attire ce qui va avec. De plus, les joueurs les plus habiles pourraient chercher à se servir de notre entreprise pour blanchir : à eux d'en trouver les failles.</div>
+    </div>
+    <div class="feature-card">
+      <div class="feature-name">Du jeu administratif</div>
+      <div class="feature-desc">Avec le gouvernement, les organismes de régulation, les forces de l'ordre et les autres entreprises, via les partenariats notamment.</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <p><b>Point supplémentaire.</b> Nous voulons donner un maximum de jeu, et nous pensons que les joueurs du légal comme de l'illégal peuvent trouver un intérêt à interagir avec nous. Un casino est une faille exploitable à plusieurs niveaux et nous en avons conscience, donc nous y ferons attention. Notre but sera toujours de rester dans le légal, mais en suivant le courant du jeu et ce que l'on nous proposera.</p>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="gestion">
+  <div class="section-eyebrow">Encadrement</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Situations difficiles</h2>
+  <ul class="clean">
+    <li><b>Conflit entre joueurs.</b> Réglé en interne et à froid, hors situation, avec les deux parties. Passage au staff si le problème est HRP ou s'il dépasse le cadre de l'entreprise.</li>
+    <li><b>Plainte d'un client ou d'un tiers.</b> Prise au sérieux, examinée avec le responsable de soirée concerné, réponse apportée. Nous ne couvrons pas un employé qui a eu tort.</li>
+    <li><b>Employé inactif.</b> Un message d'abord, parce qu'il peut y avoir une raison. Sans retour et sans présence, le poste est libéré pour ne pas bloquer un joueur qui voudrait cette place.</li>
+    <li><b>Absence de notre côté.</b> Annoncée à l'avance dans la mesure du possible, avec délégation à un responsable pour que les soirées annoncées soient tenues. En cas d'absence longue, le staff est prévenu directement.</li>
+  </ul>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="annexes">
+  <div class="section-eyebrow">Références</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Liens et annexes</h2>
+  <p>Tout ce qui accompagne le dossier est regroupé ici, pour que le staff n'ait pas à chercher dans les pages.</p>
+
+  <h4>L'établissement en ligne</h4>
+  <ul class="clean">
+    <li><a href="https://odoka-sites.github.io/casino-n-site-public/" target="_blank" rel="noopener">Site public du Casino Palmer</a>, destiné aux clients : présentation, fonctionnement des jeux et des jetons, soirées et statut VIP, règlement et formulaire de réclamation.</li>
+  </ul>
+
+  <h4>La gestion interne</h4>
+  <ul class="clean">
+    <li><a href="https://docs.google.com/spreadsheets/d/1gDFZqNlZSvBuF7u6SiM5XWc2eQusSemeTccCMPC9Gj0/edit?usp=sharing" target="_blank" rel="noopener">Comptabilité du Casino Palmer</a> : Tableau de bord hebdomadaire, soirées, personnel, primes, caisse et coffre, partenariats. Trois semaines d'exemple, dont deux clôturées et une volontairement en cours pour montrer la gestion des salaires. Les montants sont des chiffres de présentation, à redéfinir.</li>
+    <li><a href="https://docs.google.com/spreadsheets/d/113cAjbBMK5AtePVpH-38jPqwhRb7k5FebaAU1O6IQY0/edit?usp=sharing" target="_blank" rel="noopener">Liste VIP et liste des sanctions</a> : La liste que la sécurité consulte à l'entrée, et celle du cercle VIP. Nom, décision, date, motif, auteur de la décision et date de levée. Les lignes qui y figurent sont des exemples.</li>
+    <li><a href="https://odoka-sites.github.io/casino-n-recrutement/" target="_blank" rel="noopener">Recrutement et formation</a> : les deux documents que nous avons écrits avant d'avoir le moindre employé. Le <b>manuel du personnel</b>, avec ce que nous attendons d'un candidat, le parcours d'embauche, la période d'essai, le programme de formation poste par poste et notre règlement intérieur en sept règles. Et le <b>guide de la direction</b>, avec le déroulé d'un entretien, les deux familles de mises en situation et ce que nous y observons, la conduite d'une formation et d'une période d'essai. Cette adresse est celle du dossier et de la direction : le personnel recevra sa propre page, qui ne contient que le manuel et à laquelle le guide n'est pas accessible. Nous ne la joignons pas ici, son contenu est celui que vous avez déjà sous les yeux.</li>
+  </ul>
+
+  <h4>Le dossier</h4>
+  <ul class="clean">
+    <li><a href="index.html">Accueil et identification du dossier</a></li>
+    <li><a href="rp.html">Volet roleplay, la demande adressée au gouvernement</a></li>
+    <li><a href="hrp.html">Volet hors roleplay, la présente page</a></li>
+  </ul>
+
+  <h4>Le lieu</h4>
+  <ul class="clean">
+    <li><a href="https://www.youtube.com/watch?v=9b-VFe_WQHs" target="_blank" rel="noopener">Vidéo de présentation de l'hôtel</a></li>
+    <li><a href="https://www.gn.studio/package/von-crastenburg-casino" target="_blank" rel="noopener">Fiche du mapping, Von Crastenburg Casino, GN Studio</a></li>
+    <li><a href="rp.html#lieu">Galerie des salles dans le volet roleplay</a></li>
+  </ul>
+
+  <h4>Scripts proposés si besoin</h4>
+  <ul class="clean">
+    <li><a href="https://forum.cfx.re/t/esx-qb-standalone-casino-table-games-roulette-blackjack-three-card-poker/5139952" target="_blank" rel="noopener">Casino Table Games, fiche sur le forum Cfx.re</a>, et sa <a href="https://youtu.be/LZXanVvvOS0" target="_blank" rel="noopener">vidéo de démonstration</a>.</li>
+    <li><a href="https://forum.cfx.re/t/esx-qbcore-standalone-casino-slots-with-custom-ui/5103058" target="_blank" rel="noopener">Casino Slots, fiche sur le forum Cfx.re</a>, et sa <a href="https://youtu.be/i_Yn0kJhGfI" target="_blank" rel="noopener">vidéo de démonstration</a>.</li>
+  </ul>
+
+  <h4>Ce qui reste à produire</h4>
+  <p>Tout ce qui précède est déjà en ligne et consultable, les liens figurent plus haut. Une seule pièce n'est pas encore établie, et elle ne dépend pas de nous.</p>
+  <ul class="clean">
+    <li>Le justificatif de gains lui-même, qui sera rédigé en jeu par un avocat. Les mentions que nous nous engageons à y faire porter figurent dans le volet roleplay.</li>
+  </ul>
+</div>
+
+<hr class="divider">
+
+<div class="section section-narrow anim" id="engagements">
+  <div class="section-eyebrow">Parole donnée</div>
+  <div class="section-deco-line"></div>
+  <h2 class="section-title">Engagements</h2>
+  <ul class="clean">
+    <li><b>Sérieux et activité de la direction.</b> Nous sommes présents tous les soirs sur les créneaux annoncés, et l'administratif de l'entreprise est déjà prêt avant l'autorisation, pas après : comptabilité, site public, Discord et listes internes tournent déjà.</li>
+    <li><b>Cohérence avec le lore.</b> L'établissement s'inscrit dans le cadre légal du serveur, reconnaît l'autorité du gouvernement et des organismes de régulation, et s'appuie sur les règles économiques en place plutôt que de les contourner.</li>
+    <li><b>Activité roleplay régulière.</b> Nous nous engageons sur une à deux ouvertures par semaine et sur une à deux soirées exceptionnelles par mois, et nous préviendrons le staff si nous ne pouvons plus tenir ce rythme.</li>
+  </ul>
+
+  <div class="callout">
+    <p>Nous restons disponibles pour toute question du staff, et prêts à revoir le projet si une partie du dossier ne convient pas.</p>
+  </div>
+</div>
+
+<div class="pager">
+  <a href="rp.html">&#8592; Demande officielle</a>
+  <a href="index.html">Accueil &#8594;</a>
+</div>
+
+<footer>
+  <div class="flourish" style="margin-bottom:14px"><i></i><b></b><i></i></div>
+  <strong>Casino Palmer</strong><br>
+  Partie II, volet hors roleplay.
+</footer>
+
+</div>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.anim').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
